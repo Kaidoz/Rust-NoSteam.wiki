@@ -1,3 +1,3 @@
-NoSteamHelper - [Download](https://github.com/Kaidoz/Rust-NoSteam/blob/master/Plugins/NoSteamHelper.cs)
+NoSteamHelper - [Download](https://raw.githubusercontent.com/Kaidoz/Rust-NoSteam/master/Plugins/NoSteamHelper.cs)
 
-SteamChecksMod - [Download](https://github.com/Kaidoz/Rust-NoSteam/blob/master/Plugins/SteamChecksMod.cs)
+SteamChecksMod - [Download](https://raw.githubusercontent.com/Kaidoz/Rust-NoSteam/master/Plugins/SteamChecksMod.cs)
